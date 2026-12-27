@@ -1,0 +1,18 @@
+{
+  "time": "2026-01-02T10:00:00Z",
+  "build": "demo",
+  "ram": 91,
+  "cpu": 19,
+  "top": [
+    {
+      "Name": "Player",
+      "MiB": 700
+    }
+  ],
+  "items": {
+    "app/old": "Player 2",
+    "startup/test": "D:\\Music\\player.exe",
+    "shortcut/example": "D:\\Music\\Albums\\mix.txt",
+    "path/demo": "D:\\MusicBox"
+  }
+}

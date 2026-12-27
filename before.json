@@ -1,0 +1,10 @@
+{
+  "time": "2026-01-01T10:00:00Z",
+  "build": "demo",
+  "ram": 41,
+  "cpu": 12,
+  "items": {
+    "app/old": "Player 1",
+    "service/test": "Auto | D:\\Music\\player.exe"
+  }
+}
